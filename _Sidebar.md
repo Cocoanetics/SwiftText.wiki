@@ -1,10 +1,11 @@
 ### Pages
 
+- [Home](Home)
 
 **Docs**
-- [DOCX_WRITING](DOCX_WRITING)
+- [DOCX Writing](DOCX-Writing)
 - [EPUB](EPUB)
-- [IWA-PROTOBUF-SCHEMAS](IWA-PROTOBUF-SCHEMAS)
-- [KNOWN_ISSUES](KNOWN_ISSUES)
-- [PAGES_WRITING](PAGES_WRITING)
-- [RENDER_ENGINE](RENDER_ENGINE)
+- [IWA Protobuf Schemas](IWA-Protobuf-Schemas)
+- [Known Issues](Known-Issues)
+- [Pages Writing](Pages-Writing)
+- [Render Engine](Render-Engine)

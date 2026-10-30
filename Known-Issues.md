@@ -45,7 +45,7 @@ correct; only the rendered indentation is dropped. Same-type nesting (`ul>ul`,
 ### 3. A linked image can't be built through the typed `Link` initializer
 `Link` and `Image` typed initializers require `RecurringInlineMarkup` children,
 which `Image` itself does **not** conform to. So a *valid* linked image
-(`<a><img></a>` → `[![alt](src)](href)`) can't be expressed through `Link(...)`.
+(`<a><img></a>` → `[![alt](Src)](href)`) can't be expressed through `Link(...)`.
 - **Upstream:** no dedicated issue — a deliberate type restriction (prevents
   nesting links in links) that also blocks the valid image-in-link case.
 - **In SwiftText:** handled — `makeLink` uses `Markup.withUncheckedChildren` to
